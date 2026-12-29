@@ -1,22 +1,34 @@
-# 我把南医大搬进了 Blender
+<a href="https://delermanboy.github.io/nmu/"><img width="100%" src="media/reel/cover.jpg" alt="南医大江宁校区"></a>
 
-[![从夜空俯瞰天元楼和阶梯广场](media/38.jpg)](https://delermanboy.github.io/nmu/)
-
-**[播放一分钟建模短片](https://delermanboy.github.io/nmu/)**　 ·　 [交互拆解五心雕塑](https://delermanboy.github.io/nmu/sculpture.html)　 ·　 [日夜图集](https://delermanboy.github.io/nmu/#gallery)
+<p align="center"><a href="https://delermanboy.github.io/nmu/"><img width="32.8%" src="media/reel/open.svg" alt="浏览校园"></a><a href="https://delermanboy.github.io/nmu/media/reel/#demo"><img width="32.8%" src="media/reel/play.svg" alt="日夜对照"></a><a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="32.8%" src="media/reel/watch.svg" alt="短片 01:00"></a></p>
 
 从一张校园平面图开始，先画出湖岸和道路，再让楼群依次升起。最后，把镜头架在林荫道尽头，看看五条红色曲带能不能合成记忆里的五心广场。
 
-## 一分钟里看什么
+## 五心广场，日与夜
 
-| 片段 | 建模过程 |
-| --- | --- |
-| 00:00 – 00:20 | 在成图和网格间切换，对齐校园轮廓，铺开水系、道路和植被。 |
-| 00:20 – 00:36 | 逐层组装天元楼，沿五条闭合曲线搭出五心雕塑的曲面。 |
-| 00:36 – 01:00 | 放置相机，移动日光，沿广场、图书馆和湖岸走到天元楼亮灯。 |
+<a href="https://delermanboy.github.io/nmu/media/reel/#demo"><img width="100%" src="media/reel/interaction.gif" alt="从日光走进蓝调时刻"></a>
 
-| 林荫道上的五心广场 | 同一个广场入夜后 |
-| :---: | :---: |
-| ![五心广场日景](media/9.jpg) | ![五心广场入夜](media/41.jpg) |
+[拖动分界线，对照两次渲染 ↗](https://delermanboy.github.io/nmu/media/reel/#demo)　 ·　 [拆解五心雕塑](https://delermanboy.github.io/nmu/sculpture.html)　 ·　 [校园图集](https://delermanboy.github.io/nmu/#gallery)
+
+## 一分钟里，校园如何建起来
+
+<table><tr><td width="36%"><a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="350" src="media/reel/live.gif" alt="校园与道路 · 建筑和雕塑 · 从白昼到夜晚"></a></td><td width="64%">
+
+**00:00　从平面到场景**
+
+在成图和网格间切换，沿校园轮廓铺开水系、道路和植被。
+
+**00:20　从线到面**
+
+逐层组装天元楼，沿五条闭合曲线搭出雕塑的曲面。
+
+**00:36　从白昼到亮灯**
+
+移动日光，沿广场、图书馆和湖岸走到天元楼。
+
+[播放一分钟竖屏短片 ↗](https://delermanboy.github.io/nmu/media/reel/#film)
+
+</td></tr></table>
 
 ## 转动模型
 
