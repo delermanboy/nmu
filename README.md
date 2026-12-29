@@ -8,11 +8,16 @@
 
 <a href="https://delermanboy.github.io/nmu/media/reel/#demo"><img width="100%" src="media/reel/interaction.gif" alt="从日光走进蓝调时刻"></a>
 
-[拖动分界线，对照两次渲染 ↗](https://delermanboy.github.io/nmu/media/reel/#demo)　 ·　 [拆解五心雕塑](https://delermanboy.github.io/nmu/sculpture.html)　 ·　 [校园图集](https://delermanboy.github.io/nmu/#gallery)
+[拖动日夜分界线 ↗](https://delermanboy.github.io/nmu/media/reel/#demo)　 ·　 [拆解雕塑](https://delermanboy.github.io/nmu/sculpture.html)　 ·　 [校园图集](https://delermanboy.github.io/nmu/#gallery)
 
 ## 一分钟里，校园如何建起来
 
-<table><tr><td width="36%"><a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="350" src="media/reel/live.gif" alt="校园与道路 · 建筑和雕塑 · 从白昼到夜晚"></a></td><td width="64%">
+<a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="100%" src="media/reel/live.gif" alt="一分钟的校园重建过程，从铺路到日落"></a>
+
+[观看一分钟竖屏短片 ↗](https://delermanboy.github.io/nmu/media/reel/#film)
+
+<details>
+<summary>展开建模时间线</summary>
 
 **00:00　从平面到场景**
 
@@ -26,9 +31,7 @@
 
 移动日光，沿广场、图书馆和湖岸走到天元楼。
 
-[播放一分钟竖屏短片 ↗](https://delermanboy.github.io/nmu/media/reel/#film)
-
-</td></tr></table>
+</details>
 
 ## 转动模型
 
