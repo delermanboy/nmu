@@ -1,0 +1,41 @@
+﻿《我把南医大搬进了 Blender》
+南京医科大学江宁校区  ·  个人三维重建
+
+这是个人制作的校园模型。校徽仅用于说明建模对象，校方未参与制作。
+本片由 Blender 模型、原始渲染图与模型数据生成的动画合成，配乐与拟音为本片合成，无口播。
+校园建筑与植被经过简化，场景按米建模，未经现场测绘。7,003 指模型种植点数，23,040 指片中雕塑网格顶点数。天元楼的楼层与高度沿用原片采用的建设项目资料，校方平面图另标为 16F。
+
+00–04 秒  同一个江宁校区机位从成图切到网格。
+04–20 秒  校园轮廓、水系、道路、树木与楼群依次出现。
+20–26 秒  天元楼结构与立面逐层组装。
+26–36 秒  五心广场的雕塑从闭合曲线变成曲面，再从灰模转到红色材质。
+36–43 秒  在模型中展示机位、日照变化和渲染按键。
+43–55 秒  五心广场、校门、图书馆、运动场和湖边的日夜景观。
+55–60 秒  天元楼亮灯，校徽与校名出现。镜头从立面切进线框，沿三维轨迹拉升至开场机位。
+
+照片与工程参考
+南京医科大学江宁校区平面图
+https://jjc.njmu.edu.cn/2024/0718/c20324a270449/page.htm
+江宁校区航拍
+https://jjc.njmu.edu.cn/2026/0709/c19682a304335/page.htm
+天元楼项目
+https://www.njmu.edu.cn/2023/1220/c606a252366/page.htm
+五心广场校方照片
+https://cwc.njmu.edu.cn/2026/0520/c9882a301740/page.htm
+https://xyzh.njmu.edu.cn/2026/1122/c10930a309969/page.htm
+德馨楼、学海楼及湖岸建筑设计
+https://www.bdp.com/cn/projects/nanjing-medical-university
+南京医科大学校徽
+https://xyzh.njmu.edu.cn/2018/1013/c10941a135342/page.psp
+
+地理数据及天空
+底图 © OpenStreetMap contributors，ODbL 1.0。建筑、道路和水系经配准、重绘和三维化。
+https://www.openstreetmap.org/copyright
+CHMv2 · Meta and World Resources Institute (WRI), 2026. CC BY 4.0. Source imagery for CHM © 2016 Vantor.
+树冠高度数据已结合照片与场地轮廓，用于估计植被位置、高度与疏密。
+https://registry.opendata.aws/dataforgood-fb-forestsv2/
+https://creativecommons.org/licenses/by/4.0/
+Contains modified Copernicus Sentinel-2 data, 2025-10-09. 远景地表色彩。
+Mapzen / AWS Terrain Tiles. 周边地形经采样和平滑。
+https://registry.opendata.aws/terrain-tiles/
+天空环境图来自 Poly Haven（CC0），在模型中调整了朝向、曝光与色彩。
