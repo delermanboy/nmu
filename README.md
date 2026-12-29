@@ -12,7 +12,7 @@
 
 ## 一分钟里，校园如何建起来
 
-<a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="100%" src="media/reel/live.gif" alt="一分钟的校园重建过程，从铺路到日落"></a>
+<a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="100%" src="media/reel/live.gif?v=timeline" alt="一分钟的校园重建过程，从铺路到日落"></a>
 
 [观看一分钟竖屏短片 ↗](https://delermanboy.github.io/nmu/media/reel/#film)
 
