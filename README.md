@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/nmu/"><img width="100%" src="media/reel/cover.jpg" alt="南医大江宁校区"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/nmu/"><img width="32.8%" src="media/reel/open.svg" alt="浏览校园"></a><a href="https://delermanboy.github.io/nmu/media/reel/#demo"><img width="32.8%" src="media/reel/play.svg" alt="日夜对照"></a><a href="https://delermanboy.github.io/nmu/media/reel/#film"><img width="32.8%" src="media/reel/watch.svg" alt="短片 01:00"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/nmu/"><img width="32.8%" src="media/reel/open.svg" alt="浏览校园"></a><a href="https://delermanboy.github.io/nmu/media/reel/#demo"><img width="32.8%" src="media/reel/play.svg" alt="日夜对照"></a><a href="https://delermanboy.github.io/delermanboy/watch/nmu/"><img width="32.8%" src="media/reel/watch.svg" alt="短片 01:00"></a></p>
 
 从一张校园平面图开始，先画出湖岸和道路，再让楼群依次升起。最后，把镜头架在林荫道尽头，看看五条红色曲带能不能合成记忆里的五心广场。
 
@@ -40,3 +40,7 @@
 这是南京医科大学江宁校区的个人三维重建作品，校方未参与制作。场景按米建模，建筑和植被做过简化，未经现场测绘。仓库提供网页、交互模型、精选渲染和短片，原始 Blender 工程未随展页发布。
 
 [制作过程、参考资料和素材署名](SOURCES.txt) · 地图数据 © OpenStreetMap contributors。树冠高度数据来自 Meta 与 WRI，远景使用经处理的 Copernicus Sentinel-2 数据。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[体素世界 ↗](https://delermanboy.github.io/delermanboy/watch/voxel-world/)</sub>
